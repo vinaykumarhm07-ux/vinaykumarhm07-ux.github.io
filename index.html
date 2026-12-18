@@ -70,7 +70,7 @@
       margin-bottom: 18px;
     }
     h1 { font-size: 1.95rem; font-weight: 800; letter-spacing: -0.02em; margin-bottom: 6px; }
-    .hero-sub { color: var(--muted); font-size: 0.92rem; max-width: 780px; margin: 0 auto 14px; }
+    .hero-sub { color: var(--muted); font-size: 0.92rem; max-width: 820px; margin: 0 auto 14px; }
     .hero-sub strong { color: var(--text); }
     .stack-row { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; margin-bottom: 18px; }
     .s-tag {
@@ -203,8 +203,21 @@
     .t-warn { color: var(--accent); font-weight: 700; }
 
     ul.clean-list { margin-left: 16px; color: var(--muted); font-size: 0.84rem; }
-    ul.clean-list li { margin-bottom: 5px; }
+    ul.clean-list li { margin-bottom: 6px; }
     ul.clean-list li strong { color: var(--text); }
+
+    .stack-box {
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 11px 13px;
+      margin-top: 10px;
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+    .stack-box p { margin-bottom: 4px; }
+    .stack-box p:last-child { margin-bottom: 0; }
+    .stack-box strong { color: var(--text); }
 
     .ai-callout {
       background: var(--purple-bg);
@@ -213,6 +226,7 @@
       padding: 12px 14px;
       font-size: 0.82rem;
       color: var(--text);
+      margin-top: 10px;
     }
     .ai-callout a { color: #d8b4fe; font-weight: 600; text-decoration: none; }
     .ai-callout a:hover { text-decoration: underline; }
@@ -252,7 +266,7 @@
       <div class="brand">
         <span class="brand-dot"></span>
         <div>
-          <div class="brand-title">Vinay Kumar H M · Validation &amp; AI Eval Workspace</div>
+          <div class="brand-title">Vinay Kumar H M · QA Automation, Release Governance &amp; AI Evaluation</div>
           <div class="brand-sub">5+ Yrs Exp · M.Tech (VTU) · 1,000+ Plants · 10+ Countries</div>
         </div>
       </div>
@@ -268,24 +282,24 @@
     <header class="hero">
       <h1>QA Automation, Release Governance &amp; AI Evaluation</h1>
       <p class="hero-sub">
-        Joins <strong>Jira grooming and requirement/design calls</strong> early, applies <strong>FMEA</strong> and sharp UI/UX attention to detail, and validates end-to-end from <strong>physical sensors to web/mobile apps, AI/MCP workflows, and Email/SMS/WhatsApp alerts</strong>.
+        <strong>Stop Costly Rework &amp; Bad Releases:</strong> Spot edge cases in Jira grooming and design calls with FMEA—catching <strong>44 major defects across 18 tickets</strong> while owning go/no-go gates across <strong>100+ CI/CD cycles</strong> and <strong>1,000+ plants</strong>.
       </p>
       <div class="stack-row">
-        <span class="s-tag">Python</span>
-        <span class="s-tag">Google Colab</span>
-        <span class="s-tag">Playwright</span>
-        <span class="s-tag">Selenium &amp; Jenkins</span>
-        <span class="s-tag">Postman</span>
         <span class="s-tag">Jira &amp; FMEA</span>
         <span class="s-tag">Agile &amp; CI/CD</span>
-        <span class="s-tag">Claude &amp; Teams MCP</span>
+        <span class="s-tag">Selenium (Jenkins)</span>
+        <span class="s-tag">Postman</span>
+        <span class="s-tag">Python &amp; Playwright (building)</span>
+        <span class="s-tag">Google Colab</span>
+        <span class="s-tag">Claude Enterprise &amp; Teams MCP</span>
+        <span class="s-tag">LLM Evals &amp; Red Teaming</span>
       </div>
 
       <div class="switch-label">Switch Portfolio View</div>
       <div class="mode-grid">
         <button type="button" class="mode-btn active-all" id="btn-all" onclick="setMode('all')">
-          <span class="m-name">1. PROFILE</span>
-          <span class="m-hint">UAT, QA Automation &amp; AI evaluation dashboard</span>
+          <span class="m-name">1. Complete profile</span>
+          <span class="m-hint">UAT, QA automation &amp; AI evaluation dashboard</span>
         </button>
         <button type="button" class="mode-btn" id="btn-qa" onclick="setMode('qa')">
           <span class="m-name">2. UAT and QA Automation</span>
@@ -301,17 +315,17 @@
     <!-- 4-CARD METRICS ROW -->
     <div class="kpi-grid">
       <div class="kpi-card">
-        <span class="kpi-lbl">Early Bug Catch Rate</span>
+        <span class="kpi-lbl">Early Defect Catch</span>
         <span class="kpi-val">44 / 18 Tickets</span>
-        <span class="kpi-sub">Major issues via FMEA &amp; edge-case scrutiny</span>
+        <span class="kpi-sub">Major defects caught via FMEA &amp; grooming</span>
       </div>
       <div class="kpi-card">
-        <span class="kpi-lbl">Release Cadence</span>
+        <span class="kpi-lbl">Release Governance</span>
         <span class="kpi-val blue">100+ / 30+</span>
         <span class="kpi-sub">CI/CD cycles &amp; major releases since Jan 2025</span>
       </div>
       <div class="kpi-card">
-        <span class="kpi-lbl">Platform &amp; AI Scope</span>
+        <span class="kpi-lbl">Plant &amp; AI Scale</span>
         <span class="kpi-val">1,000+ Plants</span>
         <span class="kpi-sub">IU &amp; Movus PlantOS · 80,000+ AI points</span>
       </div>
@@ -328,31 +342,47 @@
       <div>
         <div class="panel" data-view="qa">
           <div class="panel-head">
-            <h2>UAT &amp; QA Automation Matrix</h2>
+            <h2>QA Automation, Release Governance &amp; AI Evaluation</h2>
             <span class="panel-meta">Agile · CI/CD · FMEA · E2E</span>
+          </div>
+          <ul class="clean-list" style="margin-bottom: 12px;">
+            <li><strong>Stop Costly Rework &amp; Bad Releases:</strong> Spot edge cases in Jira grooming and design calls with FMEA—catching <strong>44 major defects across 18 tickets</strong> while owning go/no-go gates across <strong>100+ CI/CD cycles</strong> and <strong>1,000+ plants</strong>.</li>
+            <li><strong>Eliminate Sensor-to-Alert Blind Spots:</strong> Validate from <strong>piezoelectric/MEMS sensors and firmware</strong> through web/mobile apps (<strong>IU &amp; Movus PlantOS, L2/UAD</strong>) to <strong>Email, SMS, and WhatsApp alerts</strong> so critical machine faults never go unnoticed.</li>
+            <li><strong>Prove AI &amp; MCP Safety Before Rollout:</strong> Run excessive-agency evaluations (<strong>172 prompts</strong> in <strong>Google Colab</strong>) and test <strong>Claude Enterprise &amp; Teams MCP</strong> workflows plus industrial AI outputs under real failure modes.</li>
+          </ul>
+          <div class="stack-box">
+            <p><strong>Core Technical Stack — Quality &amp; Delivery:</strong> Jira, FMEA, Agile/CI/CD, Selenium (Jenkins), Postman, Python &amp; Playwright (building)</p>
+            <p><strong>Core Technical Stack — AI &amp; Integrations:</strong> Google Colab, Claude Enterprise, Microsoft Teams MCP, LLM Evals &amp; Red Teaming</p>
+          </div>
+        </div>
+
+        <div class="panel" data-view="qa">
+          <div class="panel-head">
+            <h2>Sensor-to-Alert &amp; Release Matrix</h2>
+            <span class="panel-meta">IU &amp; Movus PlantOS</span>
           </div>
           <table>
             <thead>
               <tr>
-                <th>Scope / Stage</th>
-                <th>Validation &amp; Gate</th>
+                <th>Stage / Gate</th>
+                <th>Validation Scope</th>
                 <th>Status</th>
               </tr>
             </thead>
             <tbody>
               <tr>
-                <td><strong>Grooming &amp; Design</strong></td>
-                <td>Join PM, Dev &amp; UAT calls; flag edge cases &amp; UI details (e.g., corner radius)</td>
+                <td><strong>Grooming &amp; FMEA</strong></td>
+                <td>PM/Dev/UAT calls, edge cases, UI details &amp; 44 major bugs in 18 tickets</td>
                 <td><span class="badge-pass">ACTIVE</span></td>
               </tr>
               <tr>
-                <td><strong>Sensor &amp; Firmware</strong></td>
-                <td>Piezoelectric &amp; MEMS sensors, commissioning, telemetry &amp; Postman APIs</td>
+                <td><strong>Sensors &amp; APIs</strong></td>
+                <td>Piezoelectric/MEMS sensors, firmware, telemetry &amp; Postman checks</td>
                 <td><span class="badge-pass">VERIFIED</span></td>
               </tr>
               <tr>
-                <td><strong>Web, Mobile &amp; Alerts</strong></td>
-                <td>PlantOS, Control Room, L2/UAD apps, Covacsis &rarr; Email, SMS &amp; WhatsApp</td>
+                <td><strong>Apps &amp; Alerts</strong></td>
+                <td>PlantOS web/mobile (L2/UAD/Covacsis) &rarr; Email, SMS &amp; WhatsApp alerts</td>
                 <td><span class="badge-pass">VERIFIED</span></td>
               </tr>
               <tr>
@@ -363,68 +393,43 @@
             </tbody>
           </table>
         </div>
-
-        <div class="panel" data-view="ai">
-          <div class="panel-head">
-            <h2>AI Evaluation &amp; MCP Matrix</h2>
-            <span class="panel-meta">Colab · Python · MCP</span>
-          </div>
-          <table>
-            <thead>
-              <tr>
-                <th>Target System</th>
-                <th>Check / Risk Scope</th>
-                <th>Status</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td><strong>Excessive Agency</strong></td>
-                <td>172 prompts across 2 LLMs; 26 usable responses checked; quota limit caught</td>
-                <td><span class="badge-ai">LOGGED</span></td>
-              </tr>
-              <tr>
-                <td><strong>Claude &amp; Teams MCP</strong></td>
-                <td>PlantOS MCP across Test/UAT/Prod + Outcome Assistant &amp; Teams internal bot</td>
-                <td><span class="badge-ai">VALIDATED</span></td>
-              </tr>
-              <tr>
-                <td><strong>Safety Frameworks</strong></td>
-                <td>OWASP LLM Top 10, MITRE ATLAS, NIST AI RMF, ISO 42001, EU AI Act, DPDP</td>
-                <td><span class="badge-ai">MAPPED</span></td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
       </div>
 
       <!-- RIGHT COLUMN -->
       <div>
+        <div class="panel" data-view="ai">
+          <div class="panel-head">
+            <h2>AI Evaluation, MCP &amp; Red Teaming</h2>
+            <span class="panel-meta">ai-security-lab · MCP</span>
+          </div>
+          <ul class="clean-list">
+            <li><strong>Prove AI &amp; MCP Safety Before Rollout:</strong> Run excessive-agency evaluations (<strong>172 prompts</strong> in <strong>Google Colab</strong>) and test <strong>Claude Enterprise &amp; Teams MCP</strong> workflows plus industrial AI outputs under real failure modes.</li>
+            <li><strong>Excessive-Agency &amp; Attack Scope:</strong> Reviewed 26 usable responses across two LLMs (second model hit API quota); mapped to PortSwigger Web LLM attacks, ARENA Ch. 3.1 eval concepts, OWASP LLM Top 10, MITRE ATLAS, NIST AI RMF, ISO/IEC 42001, EU AI Act, GDPR &amp; DPDP Act.</li>
+            <li><strong>Production MCP &amp; Outcome Assistant:</strong> Validated Claude Enterprise–PlantOS MCP (Test/UAT/Prod), Microsoft Teams MCP, and Outcome Assistant (80,000+ locations).</li>
+          </ul>
+          <div class="stack-box">
+            <p><strong>Core Technical Stack — AI &amp; Integrations:</strong> Google Colab, Claude Enterprise, Microsoft Teams MCP, LLM Evals &amp; Red Teaming</p>
+            <p><strong>Core Technical Stack — Quality &amp; Delivery:</strong> Jira, FMEA, Agile/CI/CD, Selenium (Jenkins), Postman, Python &amp; Playwright (building)</p>
+          </div>
+          <div class="ai-callout">
+            Repository &amp; Harnesses: <a href="https://github.com/vinaykumarhm07-ux/ai-security-lab" target="_blank" rel="noopener noreferrer">github.com/vinaykumarhm07-ux/ai-security-lab</a>
+          </div>
+        </div>
+
         <div class="panel" data-view="qa">
           <div class="panel-head">
-            <h2>Execution &amp; Delivery Log</h2>
+            <h2>Execution &amp; Escalation Log</h2>
             <span class="panel-meta">Jenkins · Selenium · Playwright</span>
           </div>
           <div class="terminal">
-            <div class="t-line"><span class="t-ok">[PASS]</span> Jira grooming &amp; FMEA check: 44 major issues surfaced across 18 tickets</div>
-            <div class="t-line"><span class="t-ok">[PASS]</span> E2E chain: sensor/firmware &rarr; API/dashboard &rarr; Email/SMS/WhatsApp alerts</div>
-            <div class="t-line"><span class="t-ok">[PASS]</span> Jenkins Selenium regression + Postman REST/JSON checks in CI/CD</div>
-            <div class="t-line"><span class="t-warn">[BUILD]</span> Python + Playwright automation suite &amp; Colab eval notebooks</div>
+            <div class="t-line"><span class="t-ok">[PASS]</span> FMEA &amp; grooming: 44 major defects caught across 18 Jira tickets</div>
+            <div class="t-line"><span class="t-ok">[PASS]</span> Full chain: sensor/firmware &rarr; web/mobile &rarr; Email/SMS/WhatsApp alerts</div>
+            <div class="t-line"><span class="t-ok">[PASS]</span> Jenkins Selenium regression + Postman API checks in weekly CI/CD</div>
+            <div class="t-warn">[BUILD]</span> Python + Playwright automation &amp; Colab eval notebooks</div>
           </div>
           <ul class="clean-list">
-            <li><strong>Career &amp; Scale:</strong> Assistant Manager – Product Validation at Infinite Uptime (Sept 2021–Present); SPOC for SLB, THK &amp; CEO/SVP/VP escalations across 10+ countries.</li>
-            <li><strong>Process ROI:</strong> Freshworks L1 support &amp; WhatsApp channel setup; 600+ staff Power Automate idea workflow; SLB Bridge Builder Award.</li>
+            <li><strong>Global Escalations &amp; ROI:</strong> SPOC for SLB, THK &amp; CEO/SVP/VP escalations across 10+ countries; Freshworks L1/WhatsApp setup; 600+ staff Power Automate idea workflow; SLB Bridge Builder Award.</li>
           </ul>
-        </div>
-
-        <div class="panel" data-view="ai">
-          <div class="panel-head">
-            <h2>AI Red Teaming &amp; Eval Preview</h2>
-            <span class="panel-meta">ai-security-lab</span>
-          </div>
-          <div class="ai-callout">
-            <strong>Harnesses &amp; Study:</strong> Excessive-agency prompt suite (172 prompts), PortSwigger Web LLM attacks, ARENA Ch. 3.1 evaluation theory, and LLM-as-a-judge rubrics. Inspect code at <a href="https://github.com/vinaykumarhm07-ux/ai-security-lab" target="_blank" rel="noopener noreferrer">github.com/vinaykumarhm07-ux/ai-security-lab</a>.
-          </div>
         </div>
       </div>
     </div>
@@ -432,12 +437,12 @@
     <!-- CREDENTIALS & DIRECT CONTACT -->
     <div class="panel" data-view="all qa ai">
       <div class="panel-head">
-        <h2>Education, Certifications &amp; Direct Contact</h2>
-        <span class="panel-meta">M.Tech (Top 5) · B.E. Mechanical</span>
+        <h2>Experience, Education &amp; Direct Contact</h2>
+        <span class="panel-meta">Infinite Uptime · M.Tech (Top 5) · B.E.</span>
       </div>
       <ul class="clean-list" style="margin-bottom: 12px;">
-        <li><strong>Education:</strong> M.Tech Engineering Analysis &amp; Design (SDMCET, VTU Top 5, 2017); B.E. Mechanical Engineering (AIT, 2014; HAL project); earlier R&amp;D/FEA at NDRF &amp; fabrication at Tata Marcopolo.</li>
-        <li><strong>Certifications &amp; Languages:</strong> 2026 credentials from BlueDot Impact, Anthropic Claude Academy, Pendo x Mind the Product, Product Space, McKinsey Forward, OPSWAT ICIP, micro1 &amp; PMI; ISO 18436-2 Cat. 1 Vibration Analyst; Hero Vired Data Science; Kannada, English (C1), Hindi (C1).</li>
+        <li><strong>Infinite Uptime (Sept 2021–Present):</strong> Assistant Manager – Product Validation (Jan 2026–Present) after Sr. Engineer Validation (Jun–Dec 2025), Sr. Engineer Support (Jan–May 2025) &amp; Engineer CoE (2021–2024); earlier R&amp;D/FEA at NDRF &amp; fabrication at Tata Marcopolo.</li>
+        <li><strong>Education &amp; Credentials:</strong> M.Tech Engineering Analysis &amp; Design (SDMCET, VTU Top 5, 2017) &amp; B.E. Mechanical (AIT, 2014); 2026 certs from BlueDot Impact, Anthropic Claude Academy, Pendo x Mind the Product, Product Space, McKinsey Forward, OPSWAT ICIP, micro1 &amp; PMI; ISO 18436-2 Cat. 1 Vibration Analyst; Hero Vired Data Science; Kannada, English (C1), Hindi (C1).</li>
       </ul>
       <div class="bottom-grid">
         <div class="c-card">
