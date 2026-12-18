@@ -30,7 +30,7 @@
     }
     .wrap { max-width: 1080px; margin: 0 auto; }
 
-    /* Top Bar */
+    /* Top Workspace Bar */
     .topbar {
       display: flex;
       flex-wrap: wrap;
@@ -44,7 +44,7 @@
       margin-bottom: 18px;
     }
     .brand { display: flex; align-items: center; gap: 10px; }
-    .brand-dot { width: 9px; height: 9px; border-radius: 50%; background: var(--green); flex-shrink: 0; }
+    .brand-dot { width: 9px; height: 9px; border-radius: 50%; background: var(--green); }
     .brand-title { font-size: 0.85rem; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; }
     .brand-sub { font-size: 0.75rem; color: var(--muted); }
     .top-links { display: flex; flex-wrap: wrap; gap: 8px; }
@@ -60,7 +60,7 @@
     }
     .top-link:hover { border-color: var(--accent); color: var(--accent); }
 
-    /* Hero */
+    /* Hero & Stack */
     .hero {
       text-align: center;
       background: var(--surface);
@@ -114,7 +114,7 @@
     .mode-btn.active-ai { border-color: var(--purple); background: var(--purple-bg); }
     .mode-btn.active-ai .m-name { color: var(--purple); }
 
-    /* KPI Row */
+    /* Top KPI Strip */
     .kpi-grid {
       display: grid;
       grid-template-columns: repeat(4, minmax(0, 1fr));
@@ -133,7 +133,7 @@
     .kpi-val.blue { color: var(--accent); }
     .kpi-sub { font-size: 0.77rem; color: var(--muted); }
 
-    /* Workspace */
+    /* Main 2-Column Workspace */
     .workspace {
       display: grid;
       grid-template-columns: 1.25fr 1fr;
@@ -142,7 +142,7 @@
     }
     .workspace.single-col { grid-template-columns: 1fr; }
     .col { display: flex; flex-direction: column; gap: 14px; }
-    .col.hidden { display: none; }
+    .col.hidden, .panel.hidden { display: none; }
 
     .panel {
       background: var(--surface);
@@ -178,6 +178,16 @@
       border-radius: 4px;
       white-space: nowrap;
     }
+    .badge-ai {
+      display: inline-block;
+      font-size: 0.7rem;
+      font-weight: 700;
+      color: var(--purple);
+      background: var(--purple-bg);
+      padding: 2px 6px;
+      border-radius: 4px;
+      white-space: nowrap;
+    }
     .badge-plan {
       display: inline-block;
       font-size: 0.7rem;
@@ -189,6 +199,7 @@
       white-space: nowrap;
     }
 
+    /* Terminal & AI Eval Preview */
     .terminal {
       background: #060911;
       border: 1px solid var(--border);
@@ -206,7 +217,6 @@
 
     ul.clean-list { margin-left: 16px; color: var(--muted); font-size: 0.84rem; }
     ul.clean-list li { margin-bottom: 6px; }
-    ul.clean-list li:last-child { margin-bottom: 0; }
     ul.clean-list li strong { color: var(--text); }
 
     .stack-box {
@@ -234,6 +244,7 @@
     .ai-callout a { color: #d8b4fe; font-weight: 600; text-decoration: none; }
     .ai-callout a:hover { text-decoration: underline; }
 
+    /* Bottom Contact & Profile Summary */
     .bottom-stack { display: flex; flex-direction: column; gap: 14px; }
     .bottom-grid {
       display: grid;
@@ -263,6 +274,8 @@
 </head>
 <body>
   <div class="wrap">
+
+    <!-- TOP BAR -->
     <div class="topbar">
       <div class="brand">
         <span class="brand-dot"></span>
@@ -279,6 +292,7 @@
       </div>
     </div>
 
+    <!-- HERO & 3-BUTTON SWITCHER -->
     <header class="hero">
       <h1>QA Automation, Release Governance &amp; AI Evaluation</h1>
       <p class="hero-sub">
@@ -312,6 +326,7 @@
       </div>
     </header>
 
+    <!-- 4-CARD METRICS ROW -->
     <div class="kpi-grid">
       <div class="kpi-card">
         <span class="kpi-lbl">Early Defect Catch</span>
@@ -335,8 +350,10 @@
       </div>
     </div>
 
+    <!-- MAIN 2-COLUMN WORKSPACE -->
     <div class="workspace" id="workspace">
-      <div class="col" id="col-qa">
+      <!-- LEFT COLUMN (QA) -->
+      <div class="col" id="col-qa" data-view="qa">
         <div class="panel">
           <div class="panel-head">
             <h2>QA Automation &amp; Release Governance</h2>
@@ -344,7 +361,7 @@
           </div>
           <ul class="clean-list" style="margin-bottom: 12px;">
             <li><strong>Stop Costly Rework &amp; Bad Releases:</strong> Spot edge cases in Jira grooming and design calls with FMEA—catching <strong>44 major defects across 18 tickets</strong> while owning go/no-go gates across <strong>100+ CI/CD cycles</strong> and <strong>1,000+ plants</strong>.</li>
-            <li><strong>Eliminate Sensor-to-Alert Blind Spots:</strong> Validate from <strong>piezoelectric/MEMS sensors and firmware</strong> through web/mobile apps (<strong>IU &amp; Movus PlantOS, L2/UAD</strong>) to machine-health <strong>Email, SMS, and WhatsApp alerts</strong> so critical faults do not go unnoticed.</li>
+            <li><strong>Eliminate Sensor-to-Alert Blind Spots:</strong> Validate from <strong>piezoelectric/MEMS sensors and firmware</strong> through web/mobile apps (<strong>IU &amp; Movus PlantOS, L2/UAD</strong>) to machine-health <strong>Email, SMS, and WhatsApp alerts</strong> so critical faults never go unnoticed.</li>
             <li><strong>Separate Support From Alerts:</strong> Keep L1 <strong>WhatsApp customer support &amp; triage workflows</strong> distinct from automated machine-health alert triggers, SLA routing, and escalation paths.</li>
           </ul>
           <div class="stack-box">
@@ -389,7 +406,7 @@
               </tr>
               <tr>
                 <td><strong>Go / No-Go Gate</strong></td>
-                <td>Weekly Wednesday CI/CD sign-off; 2 yrs uptime &amp; 0 major bugs on core</td>
+                <td>Weekly Wednesday CI/CD sign-off; 2 yrs / 100% uptime &amp; 0 major bugs on core</td>
                 <td><span class="badge-pass">OWNED</span></td>
               </tr>
             </tbody>
@@ -405,7 +422,7 @@
             <div class="t-line"><span class="t-ok">[PASS]</span> FMEA &amp; grooming: 44 major defects caught across 18 Jira tickets</div>
             <div class="t-line"><span class="t-ok">[PASS]</span> Full chain: sensor/firmware &rarr; web/mobile &rarr; Email/SMS/WhatsApp alerts</div>
             <div class="t-line"><span class="t-ok">[PASS]</span> Jenkins Selenium regression + Postman API checks in weekly CI/CD</div>
-            <div class="t-line"><span class="t-warn">[BUILD]</span> Python + Playwright automation &amp; Colab eval notebooks</div>
+            <div class="t-warn">[BUILD]</span> Python + Playwright automation &amp; Colab eval notebooks</div>
           </div>
           <ul class="clean-list">
             <li><strong>Global Escalations &amp; ROI:</strong> SPOC for SLB, THK &amp; CEO/SVP/VP escalations across 10+ countries; Freshworks L1/WhatsApp support separated from machine alerts; 600+ staff Power Automate idea workflow; SLB Bridge Builder Award.</li>
@@ -413,7 +430,8 @@
         </div>
       </div>
 
-      <div class="col" id="col-ai">
+      <!-- RIGHT COLUMN (AI) -->
+      <div class="col" id="col-ai" data-view="ai">
         <div class="panel">
           <div class="panel-head">
             <h2>Production MCP Integration Testing</h2>
@@ -445,8 +463,9 @@
       </div>
     </div>
 
+    <!-- SHARED BOTTOM STACK -->
     <div class="bottom-stack">
-      <div class="panel">
+      <div class="panel" data-view="all qa ai">
         <div class="panel-head">
           <h2>Executable Next Additions (Artifacts, Not Claims)</h2>
           <span class="panel-meta">15-Day Sprint · Repo-Verifiable</span>
@@ -479,7 +498,7 @@
         </table>
       </div>
 
-      <div class="panel">
+      <div class="panel" data-view="all qa ai">
         <div class="panel-head">
           <h2>Experience, Education &amp; Direct Contact</h2>
           <span class="panel-meta">Infinite Uptime · M.Tech (Top 5) · B.E.</span>
@@ -504,6 +523,7 @@
         </div>
       </div>
     </div>
+
   </div>
 
   <script>
@@ -511,20 +531,20 @@
       var workspace = document.getElementById('workspace');
       var colQa = document.getElementById('col-qa');
       var colAi = document.getElementById('col-ai');
-      var buttons = document.querySelectorAll('.mode-btn[data-mode]');
+      var buttons = Array.prototype.slice.call(document.querySelectorAll('.mode-btn[data-mode]'));
 
       function setMode(mode) {
         var activeMode = (mode === 'qa' || mode === 'ai') ? mode : 'all';
 
-        for (var i = 0; i < buttons.length; i++) {
-          var btn = buttons[i];
-          var isActive = btn.getAttribute('data-mode') === activeMode;
+        buttons.forEach(function (btn) {
+          var btnMode = btn.getAttribute('data-mode');
+          var isActive = btnMode === activeMode;
           btn.classList.remove('active-all', 'active-qa', 'active-ai');
           if (isActive) {
             btn.classList.add('active-' + activeMode);
           }
           btn.setAttribute('aria-pressed', isActive ? 'true' : 'false');
-        }
+        });
 
         if (colQa) {
           colQa.classList.toggle('hidden', activeMode === 'ai');
@@ -537,12 +557,13 @@
         }
       }
 
-      for (var j = 0; j < buttons.length; j++) {
-        buttons[j].addEventListener('click', function () {
-          setMode(this.getAttribute('data-mode'));
+      buttons.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          setMode(btn.getAttribute('data-mode'));
         });
-      }
+      });
 
+      window.setMode = setMode;
       setMode('all');
     })();
   </script>
