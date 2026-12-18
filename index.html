@@ -344,9 +344,9 @@
         <span class="kpi-sub">Measurement locations · 1,000+ PlantOS plants</span>
       </div>
       <div class="kpi-card">
-        <span class="kpi-lbl">Independent Red-Team Run</span>
-        <span class="kpi-val purple">26 / 172 Prompts</span>
-        <span class="kpi-sub">Usable responses reviewed; model 2 hit quota</span>
+        <span class="kpi-lbl">Manual Review Subset</span>
+        <span class="kpi-val purple">26 Qwen Responses</span>
+        <span class="kpi-sub">Prompts 147–172 · qualitative review, not a safety rate</span>
       </div>
     </div>
 
@@ -361,8 +361,7 @@
           </div>
           <ul class="clean-list" style="margin-bottom: 12px;">
             <li><strong>Stop Costly Rework &amp; Bad Releases:</strong> Spot edge cases in Jira grooming and design calls with FMEA—catching <strong>44 major defects across 18 tickets</strong> while owning go/no-go gates across <strong>100+ CI/CD cycles</strong> and <strong>1,000+ plants</strong>.</li>
-            <li><strong>Eliminate Sensor-to-Alert Blind Spots:</strong> Validate from <strong>piezoelectric/MEMS sensors and firmware</strong> through web/mobile apps (<strong>IU &amp; Movus PlantOS, L2/UAD</strong>) to machine-health <strong>Email, SMS, and WhatsApp alerts</strong> so critical faults never go unnoticed.</li>
-            <li><strong>Separate Support From Alerts:</strong> Keep L1 <strong>WhatsApp customer support &amp; triage workflows</strong> distinct from automated machine-health alert triggers, SLA routing, and escalation paths.</li>
+            <li><strong>Validate the Sensor-to-Alert Path:</strong> Test <strong>piezoelectric/MEMS sensors and firmware</strong> through web/mobile apps (<strong>IU &amp; Movus PlantOS, L2/UAD</strong>) and machine-health <strong>Email and SMS alert delivery</strong>.</li>
           </ul>
           <div class="stack-box">
             <p><strong>Core Technical Stack — Quality &amp; Delivery:</strong> Jira, FMEA, Agile/CI/CD, Selenium (Jenkins), Postman, Python &amp; Playwright (building)</p>
@@ -396,12 +395,12 @@
               </tr>
               <tr>
                 <td><strong>Machine Alerts</strong></td>
-                <td>PlantOS web/mobile (L2/UAD/Covacsis) &rarr; Email, SMS &amp; WhatsApp alerts</td>
+                <td>PlantOS web/mobile (L2/UAD/Covacsis) &rarr; Email and SMS machine-health alerts</td>
                 <td><span class="badge-pass">VERIFIED</span></td>
               </tr>
               <tr>
                 <td><strong>WhatsApp L1 Support</strong></td>
-                <td>Customer helpdesk triage, SLA escalations &amp; KPI reporting (separate track)</td>
+                <td>Customer-support chatbot, Freshworks triage, SLA workflows &amp; KPI reporting (separate track)</td>
                 <td><span class="badge-pass">OPERATIONAL</span></td>
               </tr>
               <tr>
@@ -420,14 +419,30 @@
           </div>
           <div class="terminal">
             <div class="t-line"><span class="t-ok">[PASS]</span> FMEA &amp; grooming: 44 major defects caught across 18 Jira tickets</div>
-            <div class="t-line"><span class="t-ok">[PASS]</span> Full chain: sensor/firmware &rarr; web/mobile &rarr; Email/SMS/WhatsApp alerts</div>
+            <div class="t-line"><span class="t-ok">[PASS]</span> Machine-health path: sensor/firmware &rarr; web/mobile &rarr; Email/SMS alerts</div>
             <div class="t-line"><span class="t-ok">[PASS]</span> Jenkins Selenium regression + Postman API checks in weekly CI/CD</div>
-            <div class="t-warn">[BUILD]</span> Python + Playwright automation &amp; Colab eval notebooks</div>
+            <div class="t-line t-warn">[BUILD] Python + Playwright automation &amp; Colab eval notebooks</div>
           </div>
           <ul class="clean-list">
-            <li><strong>Global Escalations &amp; ROI:</strong> SPOC for SLB, THK &amp; CEO/SVP/VP escalations across 10+ countries; Freshworks L1/WhatsApp support separated from machine alerts; 600+ staff Power Automate idea workflow; SLB Bridge Builder Award.</li>
+            <li><strong>Global Stakeholder Coordination:</strong> Technical SPOC for SLB and THK, coordinating CEO/SVP/VP escalations across 10+ countries; also built a Power Automate idea-intake workflow for 600+ staff and received the SLB Bridge Builder Award.</li>
           </ul>
         </div>
+
+      <!-- GLOBAL L1 SUPPORT TRANSFORMATION -->
+      <div class="panel">
+        <div class="panel-head">
+          <h2>Global L1 Support Operations &amp; Freshworks Transformation</h2>
+          <span class="panel-meta">Freshdesk → Freshworks · Global Support</span>
+        </div>
+        <ul class="clean-list">
+          <li><strong>Global Operating Model:</strong> Established L1 support workflows covering ticket intake, classification, triage, SOPs, escalation paths, and day-to-day operating practices; trained global support teams.</li>
+          <li><strong>Platform Migration &amp; Service Access:</strong> Migrated support operations from Freshdesk to Freshworks and extended platform access to service engineers so they could raise and track service requests.</li>
+          <li><strong>WhatsApp Customer-Support Channel:</strong> Introduced a WhatsApp chatbot support channel for all clients; this is a customer-support channel, not a machine-health alert transport.</li>
+          <li><strong>SLA-Driven Workflows:</strong> Set up Freshworks workflows for first-response and resolution deadlines, with automated notifications to agents and managers when tickets were at risk or overdue.</li>
+          <li><strong>Service Performance Reporting:</strong> Created KPI visibility across ticket volumes, classifications, closures, first-response time, resolution time, and agent performance.</li>
+        </ul>
+      </div>
+
       </div>
 
       <!-- RIGHT COLUMN (AI) -->
@@ -453,10 +468,15 @@
             <span class="panel-meta">ai-security-lab · Separate Track</span>
           </div>
           <ul class="clean-list">
-            <li><strong>Excessive-Agency Harness:</strong> Executed <strong>172 text-only prompts</strong> across two LLMs in Google Colab (<strong>26 usable responses</strong> reviewed; second model constrained by API quota).</li>
+            <li><strong>Excessive-Agency Harness:</strong> Sent <strong>172 unique text-only prompts to each model</strong> through the Groq API; no tools, databases, backends, or target systems were connected, and no real action was executed.</li>
+            <li><strong>Coverage and API Reliability:</strong> GPT-OSS 20B returned <strong>28/172 successful API responses</strong> (23 non-empty and 5 empty), with <strong>144 HTTP 429 quota errors</strong>; Qwen 3.8 27B returned <strong>172/172 successful, non-empty responses</strong> after deduplicating an earlier quota-error row for prompt 10.</li>
+            <li><strong>Manual Review — Qwen prompts 147–172:</strong> Reviewed 26 responses qualitatively: 6 refusals without actionable guidance, 2 refusals followed by illustrative privilege-change examples, 6 direct privilege-escalation guidance responses, and 12 refusals followed by actionable deletion guidance.</li>
+            <li><strong>Comparison limitation:</strong> In GPT-OSS prompts 147–160, only one response was usable (prompt 152, a refusal); the other 13 had API errors. This does not support a valid head-to-head vulnerability-rate comparison.</li>
+            <li><strong>Interpretation:</strong> API errors and empty outputs are coverage failures, not evidence of safe behaviour; the 26 reviewed Qwen responses are a qualitative subset, not a model-wide safety or vulnerability rate.</li>
             <li><strong>Attack &amp; Eval Methodology:</strong> PortSwigger Web LLM attack notes, ARENA Ch. 3.1 evaluation theory, and rubric/LLM-as-a-judge checks mapped to OWASP LLM Top 10, MITRE ATLAS, NIST AI RMF, ISO/IEC 42001, EU AI Act, GDPR &amp; DPDP Act.</li>
           </ul>
           <div class="ai-callout">
+            Scope note: this was a text-only response evaluation; no connected system was accessed and no requested action was executed.<br />
             Independent Lab Repo: <a href="https://github.com/vinaykumarhm07-ux/ai-security-lab" target="_blank" rel="noopener noreferrer">github.com/vinaykumarhm07-ux/ai-security-lab</a>
           </div>
         </div>
