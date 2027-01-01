@@ -261,6 +261,22 @@
     .c-card a, .c-card span { font-size: 0.85rem; color: var(--accent); text-decoration: none; word-break: break-word; }
     .c-card span { color: var(--text); }
 
+    .credential-section { margin: 14px 0 0; padding-top: 12px; border-top: 1px solid var(--border); }
+    .credential-featured { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 9px; margin: 12px 0; }
+    .credential-item,.credential-card,.membership-block { background: var(--surface-2); border: 1px solid var(--border); border-radius: 9px; padding: 11px; }
+    .credential-item strong,.membership-block strong { display:block; color:var(--text); font-size:.78rem; margin-bottom:4px; }
+    .credential-item span,.membership-block span { display:block; color:var(--muted); font-size:.76rem; }
+    .credential-gallery { border:1px solid var(--border); border-radius:9px; padding:11px 13px; background:var(--surface-2); }
+    .credential-gallery summary { cursor:pointer; color:var(--accent); font-size:.82rem; font-weight:700; }
+    .credential-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px; margin-top:12px; }
+    .credential-card h3 { color:var(--text); font-size:.82rem; margin-bottom:4px; }
+    .credential-card p,.credential-card a { color:var(--muted); font-size:.75rem; }
+    .credential-card a { color:var(--accent); display:inline-block; margin-top:6px; }
+    .credential-note { margin-top:5px; }
+    .credential-image-placeholder { display:grid; place-items:center; min-height:74px; margin-top:9px; padding:8px; border:1px dashed #475569; border-radius:7px; color:var(--muted); font-size:.7rem; text-align:center; }
+    .membership-block { margin-top:10px; }
+    .membership-block small,.credential-disclaimer { display:block; color:var(--muted); font-size:.7rem; margin-top:5px; }
+    @media (max-width:820px) { .credential-featured { grid-template-columns:1fr; } .credential-grid { grid-template-columns:1fr; } }
     @media (max-width: 820px) {
       .kpi-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
       .workspace, .workspace.single-col { grid-template-columns: 1fr; }
@@ -527,6 +543,34 @@
           <li><strong>Infinite Uptime (Sept 2021–Present):</strong> Assistant Manager – Product Validation (Jan 2026–Present) after Sr. Engineer Validation (Jun–Dec 2025), Sr. Engineer Support (Jan–May 2025) &amp; Engineer CoE (2021–2024); earlier R&amp;D/FEA at NDRF &amp; fabrication at Tata Marcopolo.</li>
           <li><strong>Education &amp; Credentials:</strong> M.Tech Engineering Analysis &amp; Design (SDMCET, VTU Top 5, 2017) &amp; B.E. Mechanical (AIT, 2014); 2026 certs from BlueDot Impact, Anthropic Claude Academy, Pendo x Mind the Product, Product Space, McKinsey Forward, OPSWAT ICIP, micro1 &amp; PMI; ISO 18436-2 Cat. 1 Vibration Analyst; Hero Vired Data Science; Kannada, English (C1), Hindi (C1).</li>
         </ul>
+        <section class="credential-section" id="credential-gallery" data-view="all" aria-label="Credentials and professional membership">
+          <div class="panel-head">
+            <h2>Credentials &amp; Professional Membership</h2>
+            <span class="panel-meta">Complete profile · Expand to view full gallery</span>
+          </div>
+          <div class="credential-featured">
+            <div class="credential-item"><strong>AI Evaluation &amp; AI Product</strong><span>Google AI Essentials · Claude Academy (3 badges) · Pendo — Building Impactful AI Agents</span></div>
+            <div class="credential-item"><strong>QA &amp; Delivery</strong><span>OPSWAT ICIP · PMI Kickoff Agile</span></div>
+            <div class="credential-item"><strong>Product</strong><span>Pendo — Product Judgment · Product Space — API for Product Managers</span></div>
+          </div>
+          <details class="credential-gallery">
+            <summary>View complete credential gallery</summary>
+            <div class="credential-grid">
+              <article class="credential-card"><h3>Google AI Essentials</h3><p>Google · Coursera</p><p class="credential-note">Completion confirmed by Coursera email; Credly badge claim was offered separately.</p><a href="https://www.coursera.org/account/accomplishments" target="_blank" rel="noopener noreferrer">Open Coursera credentials</a><div class="credential-image-placeholder">Certificate image not yet supplied</div></article>
+              <article class="credential-card"><h3>Claude Academy — Claude 101</h3><p>Anthropic · Claude Academy</p><div class="credential-image-placeholder">Certificate image / badge not yet supplied</div></article>
+              <article class="credential-card"><h3>Claude Academy — AI capabilities and limitations</h3><p>Anthropic · Claude Academy</p><div class="credential-image-placeholder">Certificate image / badge not yet supplied</div></article>
+              <article class="credential-card"><h3>Claude Academy — Team collaboration</h3><p>Anthropic · Claude Academy</p><div class="credential-image-placeholder">Certificate image / badge not yet supplied</div></article>
+              <article class="credential-card"><h3>Pendo — Building Impactful AI Agents</h3><p>Pendo × Mind the Product</p><div class="credential-image-placeholder">Certificate image not yet supplied</div></article>
+              <article class="credential-card"><h3>Pendo — Product Judgment</h3><p>Pendo × Mind the Product</p><div class="credential-image-placeholder">Certificate image not yet supplied</div></article>
+              <article class="credential-card"><h3>Product Space — API for Product Managers</h3><p>Product Space</p><div class="credential-image-placeholder">Certificate image not yet supplied</div></article>
+              <article class="credential-card"><h3>PMI — Kickoff Agile</h3><p>Project Management Institute</p><div class="credential-image-placeholder">Badge image not yet supplied</div></article>
+              <article class="credential-card"><h3>OPSWAT ICIP</h3><p>OPSWAT Academy · Introduction to CIP</p><div class="credential-image-placeholder">Certificate image not yet supplied</div></article>
+              <article class="credential-card"><h3>McKinsey.org Forward</h3><p>Core Skills Level · 10-week programme</p><p class="credential-note">Programme completion is recorded in the CV; certificate/badge issuance needs confirmation.</p><div class="credential-image-placeholder">Certificate image not yet supplied</div></article>
+            </div>
+          </details>
+          <div class="membership-block"><strong>Professional Membership</strong><span>ISAIL Contributing Member — Tier 1</span><small>Listed separately from certifications.</small></div>
+          <p class="credential-disclaimer">Certificate images and individual verification URLs will be added when the original credential files or public badge links are available; no unverified links or substitute images are displayed.</p>
+        </section>
         <div class="bottom-grid">
           <div class="c-card">
             <span class="c-lbl">Phone</span>
@@ -574,6 +618,10 @@
         }
         if (workspace) {
           workspace.classList.toggle('single-col', activeMode !== 'all');
+        }
+        var credentialGallery = document.getElementById('credential-gallery');
+        if (credentialGallery) {
+          credentialGallery.classList.toggle('hidden', activeMode !== 'all');
         }
       }
 
